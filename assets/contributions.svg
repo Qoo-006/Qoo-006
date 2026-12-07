@@ -19,7 +19,6 @@
 <text x="33.5" y="135" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b949e">Mon</text>
 <text x="33.5" y="163" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b949e">Wed</text>
 <text x="33.5" y="191" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b949e">Fri</text>
-<rect x="67.5" y="126" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-08: 0 commits</title></rect>
 <rect x="67.5" y="140" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-09: 0 commits</title></rect>
 <rect x="67.5" y="154" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-10: 0 commits</title></rect>
 <rect x="67.5" y="168" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-11: 0 commits</title></rect>
@@ -127,7 +126,7 @@
 <rect x="277.5" y="126" width="11" height="11" rx="2" fill="#161b22"><title>2026-03-23: 0 commits</title></rect>
 <rect x="277.5" y="140" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-03-24: 13 commits</title></rect>
 <rect x="277.5" y="154" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-03-25: 1 commits</title></rect>
-<rect x="277.5" y="168" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-03-26: 12 commits</title></rect>
+<rect x="277.5" y="168" width="11" height="11" rx="2" fill="#009cf0"><title>2026-03-26: 12 commits</title></rect>
 <rect x="277.5" y="182" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-03-27: 1 commits</title></rect>
 <rect x="277.5" y="196" width="11" height="11" rx="2" fill="#161b22"><title>2026-03-28: 0 commits</title></rect>
 <rect x="291.5" y="112" width="11" height="11" rx="2" fill="#161b22"><title>2026-03-29: 0 commits</title></rect>
@@ -159,7 +158,7 @@
 <rect x="333.5" y="182" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-04-24: 1 commits</title></rect>
 <rect x="333.5" y="196" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-04-25: 1 commits</title></rect>
 <rect x="347.5" y="112" width="11" height="11" rx="2" fill="#0054b4"><title>2026-04-26: 2 commits</title></rect>
-<rect x="347.5" y="126" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-04-27: 12 commits</title></rect>
+<rect x="347.5" y="126" width="11" height="11" rx="2" fill="#009cf0"><title>2026-04-27: 12 commits</title></rect>
 <rect x="347.5" y="140" width="11" height="11" rx="2" fill="#009cf0"><title>2026-04-28: 3 commits</title></rect>
 <rect x="347.5" y="154" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-04-29: 1 commits</title></rect>
 <rect x="347.5" y="168" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-04-30: 1 commits</title></rect>
@@ -255,8 +254,8 @@
 <rect x="529.5" y="154" width="11" height="11" rx="2" fill="#009cf0"><title>2026-07-29: 4 commits</title></rect>
 <rect x="529.5" y="168" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-07-30: 1 commits</title></rect>
 <rect x="529.5" y="182" width="11" height="11" rx="2" fill="#009cf0"><title>2026-07-31: 7 commits</title></rect>
-<rect x="529.5" y="196" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-08-01: 12 commits</title></rect>
-<rect x="543.5" y="112" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-08-02: 12 commits</title></rect>
+<rect x="529.5" y="196" width="11" height="11" rx="2" fill="#009cf0"><title>2026-08-01: 12 commits</title></rect>
+<rect x="543.5" y="112" width="11" height="11" rx="2" fill="#009cf0"><title>2026-08-02: 12 commits</title></rect>
 <rect x="543.5" y="126" width="11" height="11" rx="2" fill="#009cf0"><title>2026-08-03: 3 commits</title></rect>
 <rect x="543.5" y="140" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-08-04: 1 commits</title></rect>
 <rect x="543.5" y="154" width="11" height="11" rx="2" fill="#0054b4"><title>2026-08-05: 2 commits</title></rect>
@@ -277,7 +276,7 @@
 <rect x="571.5" y="168" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-08-20: 1 commits</title></rect>
 <rect x="571.5" y="182" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-08-21: 1 commits</title></rect>
 <rect x="571.5" y="196" width="11" height="11" rx="2" fill="#009cf0"><title>2026-08-22: 3 commits</title></rect>
-<rect x="585.5" y="112" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-08-23: 12 commits</title></rect>
+<rect x="585.5" y="112" width="11" height="11" rx="2" fill="#009cf0"><title>2026-08-23: 12 commits</title></rect>
 <rect x="585.5" y="126" width="11" height="11" rx="2" fill="#0054b4"><title>2026-08-24: 2 commits</title></rect>
 <rect x="585.5" y="140" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-08-25: 28 commits</title></rect>
 <rect x="585.5" y="154" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-08-26: 23 commits</title></rect>
@@ -326,7 +325,7 @@
 <rect x="669.5" y="168" width="11" height="11" rx="2" fill="#009cf0"><title>2026-10-08: 8 commits</title></rect>
 <rect x="669.5" y="182" width="11" height="11" rx="2" fill="#009cf0"><title>2026-10-09: 11 commits</title></rect>
 <rect x="669.5" y="196" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-10-10: 51 commits</title></rect>
-<rect x="683.5" y="112" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-10-11: 12 commits</title></rect>
+<rect x="683.5" y="112" width="11" height="11" rx="2" fill="#009cf0"><title>2026-10-11: 12 commits</title></rect>
 <rect x="683.5" y="126" width="11" height="11" rx="2" fill="#009cf0"><title>2026-10-12: 9 commits</title></rect>
 <rect x="683.5" y="140" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-10-13: 21 commits</title></rect>
 <rect x="683.5" y="154" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-10-14: 18 commits</title></rect>
@@ -381,10 +380,11 @@
 <rect x="781.5" y="154" width="11" height="11" rx="2" fill="#0054b4"><title>2026-12-02: 2 commits</title></rect>
 <rect x="781.5" y="168" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-03: 0 commits</title></rect>
 <rect x="781.5" y="182" width="11" height="11" rx="2" fill="#0b3d80"><title>2026-12-04: 1 commits</title></rect>
-<rect x="781.5" y="196" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-12-05: 15 commits</title></rect>
+<rect x="781.5" y="196" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-12-05: 14 commits</title></rect>
 <rect x="795.5" y="112" width="11" height="11" rx="2" fill="#009cf0"><title>2026-12-06: 3 commits</title></rect>
-<rect x="795.5" y="126" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-07: 0 commits</title></rect>
-<text x="33.5" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#e6edf3" font-weight="600">2,365 commits in the last year<tspan fill="#8b949e" font-weight="400">  (all repos, incl. private)</tspan></text>
+<rect x="795.5" y="126" width="11" height="11" rx="2" fill="#18ccc0"><title>2026-12-07: 15 commits</title></rect>
+<rect x="795.5" y="140" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-08: 0 commits</title></rect>
+<text x="33.5" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#e6edf3" font-weight="600">2,379 commits in the last year<tspan fill="#8b949e" font-weight="400">  (all repos, incl. private)</tspan></text>
 <text x="666.5" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b949e">Less</text>
 <rect x="700.5" y="222" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="714.5" y="222" width="11" height="11" rx="2" fill="#0b3d80"/>
